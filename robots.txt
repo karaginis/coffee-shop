@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /style.css
+Disallow: /script.js
+Disallow: /coffee.jpg
+Allow: /
+
+Sitemap: https://karaginis.github.io/coffee-shop/sitemap.xml
